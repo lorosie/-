@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local experiment cache
+数据实验及对比/.matplotlib/
+
+# Generated per-seed experiment artifacts
+数据实验及对比/基线数据/data/
+数据实验及对比/基线数据/models/
+数据实验及对比/基线数据/logs/
+数据实验及对比/我的优化数据、模型、及截图/data/
+数据实验及对比/我的优化数据、模型、及截图/models/
+数据实验及对比/我的优化数据、模型、及截图/logs/
+
+# Historical local artifacts
+data/storage/
+models/model_store/
+
+# Optional local environment files
+.env
+.venv/
+venv/
